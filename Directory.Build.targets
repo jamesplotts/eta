@@ -31,7 +31,7 @@
     <Message Importance="high" Text="ETA deployed to $(ModDevDir)" />
   </Target>
 
-  <!-- Release: bin/ETA/ plus bin/ETA_<version>.zip for Nexus/GitHub. -->
+  <!-- Release: bin/ETA/ plus bin/ETA_<version>.zip for GitHub Releases. -->
   <Target Name="PackageRelease" AfterTargets="RenderManifest" Condition="'$(Configuration)' == 'Release'">
     <PropertyGroup>
       <PackRoot>$(MSBuildThisFileDirectory)bin/</PackRoot>
