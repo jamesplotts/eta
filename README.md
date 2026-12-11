@@ -1,5 +1,7 @@
 # ETA
 
+**Download:** [railroadermods.com/mod/eta](https://railroadermods.com/mod/eta) (virus-scanned releases), or install and keep it updated with the [Switchyard mod manager](https://github.com/jamesplotts/switchyard).
+
 Source: https://github.com/jamesplotts/eta
 Download: https://github.com/jamesplotts/eta/releases
 Mod Catalog: https://jamesplotts.github.io/railroader-mods/#mod=eta
